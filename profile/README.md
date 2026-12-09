@@ -62,11 +62,12 @@
 * Agda
 * Coq
 * Standard ML
-* OCaml
 * Erlang
-* Elixir
+* Ruby
 * Miranda
+* Forth
 * AUTOMATH
+* LISP
 * TeX
 
 🇺🇦 Зроблено в Україні з фокусом на гомотопічну теорію типів та формальну математику.
